@@ -2,6 +2,26 @@
 
 A small Wizard-of-Oz class prototype demonstrating prepared email suggestions inside a reply-writing experience, with explicit user review and control.
 
+## Final Project Deliverables
+
+**Primary users:** University students and young professionals who use AI to help write professional emails, including international students communicating in English.
+
+**Problem:** Switching between an email application and a separate AI tool creates unnecessary steps. Inline Email Assistant demonstrates how a writing assistant could provide suggestions directly where the user is working while keeping the final message under the user's control.
+
+| Deliverable | Link |
+| --- | --- |
+| Published prototype | [Open Inline Email Assistant](https://nonstop-pink-quadrants.replit.app/) |
+| Final Product Requirements Document | [Final PRD](prd-final.md) |
+| Implementation and Ethics | [Ethics memo](implementation-ethics.md) |
+| Evaluation report | [Five evaluation tests](#3-five-evaluation-tests), [before-and-after comparison](#4-before-and-after-comparison), [evidence interpretation](#5-evidence-interpretation) |
+| Peer feedback and revisions | [Peer feedback response](#2-peer-feedback-response), [priority improvements](#1-priority-improvements) |
+| Final AI-use disclosure | [AI-use disclosure](ai-use-disclosure.md) |
+| Demo video | [Google Drive demo folder](https://drive.google.com/drive/folders/1RQIuAQNEb7Hrb4Tg5ukXBJsKz1yfo094?usp=sharing) |
+| Prototype source code | [Inline Email Assistant](artifacts/inline-email-assistant/) |
+| Browser test script | [Evaluation script](scripts/src/test-inline-email.mjs) |
+
+**Current scope:** The prototype uses prepared responses rather than a live AI model. Its key learning is that users must be able to edit suggestions and stay in control of the final message.
+
 ## First working slice
 
 Read Alex's sample email asking about Thursday at 2 PM. Choose a listed example instruction or type it, then click **Write with AI**, attached to the instruction field.
@@ -17,6 +37,8 @@ Read Alex's sample email asking about Thursday at 2 PM. Choose a listed example 
 This prototype never sends email. Refreshing clears the session's work.
 
 ## Open and use
+
+**Published prototype:** [Open the demo](https://nonstop-pink-quadrants.replit.app/). The documented evaluation results below refer to the revised development preview.
 
 **In Replit:** Open the **Inline Email Assistant** preview and start its existing web workflow if stopped. No credentials, backend, or database are required. The revision results below refer to this development preview, not a newly published production version.
 
@@ -36,8 +58,10 @@ PORT=5173 BASE_PATH=/ pnpm --filter @workspace/inline-email-assistant run dev
 ```
 
 Open `http://localhost:5173/`.
+
 ## Demo Video
-**Draft prototype demo: https://drive.google.com/drive/folders/1RQIuAQNEb7Hrb4Tg5ukXBJsKz1yfo094?usp=sharing**
+
+[Demo recording (Google Drive folder)](https://drive.google.com/drive/folders/1RQIuAQNEb7Hrb4Tg5ukXBJsKz1yfo094?usp=sharing)
 
 ## Simulated AI
 
@@ -131,13 +155,6 @@ The observations support a narrow conclusion: the implemented example flows, vis
 2. **Extend boundary and accessibility checks:** test more unsupported paraphrases, keyboard-only recovery, and other browsers before expanding the curated examples.
 3. **Scope future capabilities separately:** arbitrary custom requests and calendar integration remain **deferred**, not implemented or promised for this revision. Investigate needs, consent, and feasibility before proposing any integrations; retain the manual path meanwhile.
 
-## 8. Draft AI-Use Disclosure
+## 8. Final AI-Use Disclosure
 
-**Draft for the student's review:** The student should verify that this disclosure matches their actual work and course policy before submission; it is not a claim of student approval.
-
-- **Tools used:** Replit Agent provided AI-assisted development and documentation. It inspected the existing React/TypeScript prototype, edited the source and README, and used terminal commands, TypeScript checking, Playwright/Chromium, and a screenshot check to verify behavior. Browser automation is testing tooling, not an AI model inside the product. The earlier first build also used Replit Agent's design assistant.
-- **Development assistance:** AI assistance helped implement supported-example matching, unsupported-request recovery, acceptance feedback, scope copy, browser assertions, and this draft revision record. It did not gather new peer interviews, fabricate participant evidence, or add calendar/Gmail connections.
-- **Representative user prompts/excerpts:** (1) “Say yes, Thursday at 2 PM works for me” — supplied as the trust-risk input; (2) “add a one-line notice on the suggestion like 'Prepared response: decline Thursday, propose Friday. Not what you asked? Edit or Cancel'”; (3) “Add a brief confirmation after accepting a suggestion, like 'Added to your draft.'” These excerpts describe development requests/test data, not live-model prompts sent by the app.
-- **Human judgment decision:** The project owner prioritized preventing opposite-meaning replies while explicitly keeping the product Wizard-of-Oz and deferring arbitrary custom requests/integrations. The agent implemented that constraint with conservative example matching; this does not imply the owner has approved every wording choice.
-- **Verification:** Replit Agent reproduced the earlier misleading response, then ran the five revised user-facing cases in Chromium and recorded the observed outcomes above. Type checking passed. These checks validate the tested preview, not a fresh production publication or a guarantee of universal correctness.
-- **AI inside the product:** There is no live generative AI. The product selects authored replies only for supported examples and rejects unsupported instructions. Its visible labels state this limitation. Development-time AI assistance must not be confused with runtime AI capability.
+See the [Final AI-Use Disclosure](ai-use-disclosure.md) for the tools used, representative requests, human decisions, verification, and AI assistance with the final documents. This replaces the draft disclosure from the checkpoint.
