@@ -7,7 +7,7 @@
 
 ### 1. AI tools used and their contributions
 
-- **ChatGPT:** Helped me organize my product idea, plan the prototype and identify improvements. I also used ChatGPT to help me express my ideas in English (because my native language is Spanish) and to draft and revise the final PRD, the Implementation and Ethics memo, and this disclosure. It assisted with the pitch and slide preparation, including a visual reconstruction of the prototype based on its source code rather than a live screenshot.
+- **ChatGPT:** Helped me organize my product idea, plan the prototype and identify improvements. I also used ChatGPT to translate the final PRD, the Implementation and Ethics memo, and this disclosure (because my native language is Spanish). It assisted with the pitch and slide preparation, including a visual reconstruction of the prototype based on its source code rather than a live screenshot.
 - **Replit Agent:** Helped build and revise the React and TypeScript prototype, implement interface behavior, prepare documentation, and run browser-based tests. It helped implement the supported-example matching, unsupported-request recovery, acceptance confirmation, and clearer simulation notices.
 
 ### 2. Examples of AI assistance
